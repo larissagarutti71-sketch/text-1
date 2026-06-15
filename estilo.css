@@ -1,10 +1,28 @@
 body{
-    background-color: rgb(237, 209, 253);
+    background-color: rgb(255, 168, 168);
 }
 div{
-      text-align: center;
+      text-align: left;
 }
 img{
-    width: 1000px;
-    height: 1000px;
+    width: 200px;
+    height: 200px;
+}
+.nome{
+    display: block;
+    margin-bottom: 15px;
+    width: 200px;
+}
+.email{
+    display: block;
+    margin-bottom: 15px;
+    width: 200px;
+}
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(235, 10, 55);
+}
+p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(226, 54, 88);
 }
